@@ -24,11 +24,10 @@ To keep the project organized, I structured the files as follows:
 
 ## Key Insights Captured
 * **Geographic Variation**: Visualizing which European countries show the highest levels of climate anxiety.
-* **Energy Preferences**: Analyzing public support for different energy sources (Nuclear vs. Renewables).
+* **Energy Preferences**: Analyzing public support for different energy sources.
 * **Personal Responsibility**: Mapping the correlation between individual beliefs and the perceived personal duty to reduce climate change.
 
 ## Learning Outcomes
 This project allowed me to practice:
 1.  Handling large-scale, professional datasets.
 2.  The importance of "cleaning data before visualizing" (Power Query).
-3.  Translating complex metadata into actionable visual stories.
